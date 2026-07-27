@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+work/
+
+# Keep generated reports/predictions local unless you intentionally upload them.
+outputs/
+
+# Local data files are large and should not be committed.
+data/
+*.zip
+*.csv
+*.xlsx
